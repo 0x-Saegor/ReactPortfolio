@@ -14,15 +14,15 @@ function About() {
             <SEO
                 title={{ fr: "À propos", en: "About" }}
                 description={{
-                    fr: "Parcours d'Arthur Le Gall : cybersécurité (CTF, Root-Me, challmaking), alternance chez Alcatel-Lucent Enterprise, BUT Informatique à l'IUT de Vannes.",
-                    en: "Arthur Le Gall's background: cybersecurity (CTFs, Root-Me, challenge design), work-study at Alcatel-Lucent Enterprise, Computer Science degree in Vannes.",
+                    fr: "Parcours d'Arthur Le Gall : électronique numérique, cybersécurité (CTF, Root-Me), alternance chez Alcatel-Lucent Enterprise, BUT Informatique à Vannes.",
+                    en: "Arthur Le Gall's background: digital electronics, cybersecurity (CTFs, Root-Me), work-study at Alcatel-Lucent Enterprise, Computer Science degree in Vannes.",
                 }}
                 path="/about"
             />
             <All_Top page_name={t({ fr: "À propos de moi", en: "About me" })}>
                 {t({
-                    fr: "La cybersécurité en pratique, mon parcours et mes expériences.",
-                    en: "Cybersecurity in practice, my background and my experience.",
+                    fr: "Mon parcours vers l'embarqué, la cybersécurité en pratique et mes expériences.",
+                    en: "My path towards embedded systems, cybersecurity in practice and my experience.",
                 })}
             </All_Top>
 

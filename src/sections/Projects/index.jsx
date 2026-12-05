@@ -10,6 +10,7 @@ import { useLang } from "../../utils/i18n";
 
 const filterLabels = {
   All: { fr: "Tous", en: "All" },
+  embarque: { fr: "Embarqué et bas niveau", en: "Embedded and low-level" },
   cyber: { fr: "Cybersécurité", en: "Cybersecurity" },
   dev: { fr: "Développement", en: "Software development" },
 };
@@ -20,8 +21,8 @@ function Projects({ featured = false }) {
   const [selected, setSelected] = useState(null);
   const { t } = useLang();
 
-  // Les projets cyber d'abord, l'ordre du fichier est gardé dans chaque groupe
-  const sorted = [...projets].sort((a, b) => (a.domain === "cyber" ? 0 : 1) - (b.domain === "cyber" ? 0 : 1));
+  // Dans l'ordre des domaines, l'ordre du fichier est gardé dans chaque groupe
+  const sorted = [...projets].sort((a, b) => domains.indexOf(a.domain) - domains.indexOf(b.domain));
   const list = featured
     ? sorted.filter((p) => p.featured)
     : sorted.filter((p) => active === "All" || p.domain === active);
@@ -33,11 +34,11 @@ function Projects({ featured = false }) {
     <section className="mx-auto max-w-6xl px-6 py-16 md:py-24">
       {featured ? (
         <SectionTitle
-          title={t({ fr: "Projets en cybersécurité", en: "Cybersecurity projects" })}
+          title={t({ fr: "Projets en embarqué et en cybersécurité", en: "Embedded and cybersecurity projects" })}
         >
           {t({
-            fr: "Test d'intrusion, infrastructure sécurisée, rétro-ingénierie. Les projets réalisés pendant le BUT sont marqués IUT avec l'année concernée.",
-            en: "Penetration testing, secure infrastructure, reverse engineering. Projects done during my degree are tagged IUT with the year.",
+            fr: "Électronique numérique, rétro-ingénierie, test d'intrusion. Les projets réalisés pendant le BUT sont marqués IUT avec l'année concernée.",
+            en: "Digital electronics, reverse engineering, penetration testing. Projects done during my degree are tagged IUT with the year.",
           })}
         </SectionTitle>
       ) : (

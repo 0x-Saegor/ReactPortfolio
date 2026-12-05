@@ -16,8 +16,8 @@ const facts = [
   {
     label: { fr: "Objectif", en: "Goal" },
     value: {
-      fr: "Cycle ingénieur cybersécurité en alternance, 2027-2030",
-      en: "Cybersecurity engineering degree as a work-study student, 2027-2030",
+      fr: "Cycle ingénieur systèmes embarqués en alternance, 2027-2030",
+      en: "Embedded systems engineering degree as a work-study student, 2027-2030",
     },
   },
   {
@@ -44,7 +44,9 @@ function Text() {
               <p>
                 J'ai découvert l'informatique pendant mon stage de 3<sup>e</sup>. Au lycée,
                 j'ai commencé les CTF, puis Root-Me et HackTheBox : c'est comme ça que je
-                suis arrivé à la cybersécurité.
+                suis arrivé à la cybersécurité. La rétro-ingénierie m'a ensuite amené à
+                regarder sous le logiciel : je construis un ordinateur à partir de portes
+                logiques pour apprendre l'électronique numérique.
               </p>
               <p>
                 En alternance chez Alcatel-Lucent Enterprise, je travaille en équipe sur un
@@ -53,9 +55,10 @@ function Text() {
                 d'applications communicantes et sécurisées.
               </p>
               <p>
-                Après le BUT, je vise une école d'ingénieur en cybersécurité, en alternance.
-                Je cherche une entreprise qui m'accueille dans une équipe sécurité pendant
-                trois ans, de 2027 à 2030.
+                Après le BUT, je vise une école d'ingénieur en systèmes embarqués, en
+                alternance. Je cherche une entreprise qui m'accueille pendant trois ans,
+                de 2027 à 2030. La sécurité des systèmes
+                embarqués est le point où mes deux centres d'intérêt se rejoignent.
               </p>
             </div>
           ) : (
@@ -63,7 +66,9 @@ function Text() {
               <p>
                 I discovered computer science during a school internship at 14. In high
                 school I started doing CTFs, then Root-Me and HackTheBox: that's how I got
-                into cybersecurity.
+                into cybersecurity. Reverse engineering then led me to look below the
+                software: I'm building a computer from logic gates to learn digital
+                electronics.
               </p>
               <p>
                 As a work-study student at Alcatel-Lucent Enterprise, I work in a team on
@@ -72,9 +77,10 @@ function Text() {
                 networked applications.
               </p>
               <p>
-                After my degree, I'm aiming for a cybersecurity engineering school as a
-                work-study student. I'm looking for a company to host me in a security team
-                for three years, from 2027 to 2030.
+                After my degree, I'm aiming for an embedded systems engineering school as a
+                work-study student. I'm looking for a company to host me for three years,
+                from 2027 to 2030. Embedded systems security is
+                where my two interests meet.
               </p>
             </div>
           )}

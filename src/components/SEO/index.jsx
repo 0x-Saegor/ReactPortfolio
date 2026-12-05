@@ -5,8 +5,8 @@ import { useLang } from "../../utils/i18n";
 const SITE_URL = "https://arthurlg.fr";
 
 const defaultTitle = {
-  fr: "Arthur Le Gall, cybersécurité et développement | Portfolio",
-  en: "Arthur Le Gall, cybersecurity and software development | Portfolio",
+  fr: "Arthur Le Gall, systèmes embarqués et sécurité | Portfolio",
+  en: "Arthur Le Gall, embedded systems and security | Portfolio",
 };
 
 // title et description acceptent une chaîne ou un objet { fr, en }

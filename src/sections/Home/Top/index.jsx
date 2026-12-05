@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Github, Linkedin, Flag } from "lucide-react";
-import profile from "../../../assets/NoBG.webp";
+import profile from "../../../assets/profile.webp";
 import TypeWriter from "../../../components/TypeWriter";
 import { useLang } from "../../../utils/i18n";
 
@@ -24,9 +24,9 @@ function Top() {
               src={profile}
               alt={t({ fr: "Photo d'Arthur Le Gall", en: "Photo of Arthur Le Gall" })}
               width={720}
-              height={1080}
+              height={720}
               fetchpriority="high"
-              className="absolute inset-x-0 bottom-0 mx-auto w-[66%]"
+              className="h-full w-full object-cover"
             />
           </div>
         </div>
@@ -43,31 +43,20 @@ function Top() {
 
           <p className="mt-6 max-w-xl text-xl font-semibold leading-snug text-ink md:text-2xl">
             {t({
-              fr: "Je cherche une alternance en cybersécurité pour mon cycle d'ingénieur, de 2027 à 2030.",
-              en: "I'm looking for a cybersecurity work-study position for my engineering degree, from 2027 to 2030.",
+              fr: "Je cherche une alternance en systèmes embarqués pour mon cycle d'ingénieur, de 2027 à 2030.",
+              en: "I'm looking for an embedded systems work-study position for my engineering degree, from 2027 to 2030.",
             })}
           </p>
           <p className="mt-4 max-w-xl leading-relaxed text-muted md:text-lg">
-            {lang === "fr" ? (
-              <>
-                Je fais de la cybersécurité depuis le lycée : tests d'intrusion, rétro-ingénierie,
-                OSINT et conception de challenges CTF. Étudiant en 3<sup>e</sup> année de BUT
-                Informatique (parcours déploiement d'applications communicantes et sécurisées)
-                à l'IUT de Vannes, je suis aussi développeur en alternance chez Alcatel-Lucent Enterprise.
-              </>
-            ) : (
-              <>
-                I've been doing cybersecurity since high school: penetration testing, reverse
-                engineering, OSINT and CTF challenge design. Third-year Computer Science student
-                (BUT Informatique, secure networked applications track) at IUT de Vannes, France,
-                I'm also a work-study software developer at Alcatel-Lucent Enterprise.
-              </>
-            )}
+            {t({
+              fr: "Étudiant en BUT Informatique à Vannes et développeur en alternance chez Alcatel-Lucent Enterprise. J'apprends l'électronique numérique et je fais de la cybersécurité depuis le lycée.",
+              en: "Computer Science student in Vannes and work-study developer at Alcatel-Lucent Enterprise. I'm learning digital electronics and I've been doing cybersecurity since high school.",
+            })}
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <a
-              href={t({ fr: "mailto:arthurleg29@gmail.com?subject=Alternance%20cybers%C3%A9curit%C3%A9", en: "mailto:arthurleg29@gmail.com?subject=Cybersecurity%20work-study" })}
+              href={t({ fr: "mailto:arthurleg29@gmail.com?subject=Alternance%20syst%C3%A8mes%20embarqu%C3%A9s", en: "mailto:arthurleg29@gmail.com?subject=Embedded%20systems%20work-study" })}
               className="rounded-md bg-accent px-5 py-3 font-medium text-on-accent transition-colors hover:bg-accent-hover"
             >
               {t({ fr: "Me contacter", en: "Contact me" })}
@@ -85,7 +74,7 @@ function Top() {
               onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
               className="px-2 py-3 font-medium text-accent underline decoration-accent/30 underline-offset-4 transition-colors hover:decoration-accent"
             >
-              {t({ fr: "Mes projets cyber", en: "My security projects" })}
+              {t({ fr: "Mes projets", en: "My projects" })}
             </Link>
           </div>
 

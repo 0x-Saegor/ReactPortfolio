@@ -30,11 +30,34 @@ import shotSafeEvent from "./projects/screens/safeevent.webp";
 import shotBateauConnexion from "./projects/screens/codebateau-connexion.webp";
 import shotBateauSerie from "./projects/screens/codebateau-serie.webp";
 import shotBateauMeteo from "./projects/screens/codebateau-meteo.webp";
+import shotNand2tetris from "./projects/screens/nand2tetris-alu.webp";
 
 // origin : "Perso", "IUT" ou "Alternance"
-// domain : "cyber" ou "dev", les projets cyber passent en premier
-// featured : mis en avant sur l'accueil et en tête de la page projets
+// domain : "embarque", "cyber" ou "dev", affichés dans cet ordre
+// featured : mis en avant sur l'accueil
 const projets = [
+  {
+    id: "nand2tetris",
+    domain: "embarque",
+    title: "Nand2Tetris",
+    label: { fr: "Construire un ordinateur complet à partir d'une seule porte logique, la Nand.", en: "Building a complete computer from a single logic gate, the Nand." },
+    origin: "Perso",
+    year: 2026,
+    featured: true,
+    url: "https://github.com/0x-Saegor/Nand2Tetris",
+    tags: ["HDL", { fr: "Logique combinatoire", en: "Combinational logic" }, "ALU", { fr: "Logique séquentielle", en: "Sequential logic" }],
+    screenshots: [{ src: shotNand2tetris, alt: { fr: "Interface de l'ALU 16 bits : entrées x et y, six bits de contrôle, sorties out, zr et ng", en: "Interface of the 16-bit ALU: x and y inputs, six control bits, out, zr and ng outputs" } }],
+    description:
+      { fr: "Je construis un ordinateur complet à partir de portes Nand : logique booléenne, ALU, mémoire, puis CPU. Après la cybersécurité, je veux comprendre la partie où le logiciel rencontre le matériel : c'est ma première étape vers l'embarqué. Où j'en suis : 2 projets terminés sur 12, le 3e en cours.", en: "I'm building a complete computer from Nand gates: boolean logic, ALU, memory, then CPU. After cybersecurity, I want to understand where software meets hardware: it's my first step towards embedded systems. Where I am: 2 projects out of 12 done, the 3rd in progress." },
+    points: [
+      { fr: "Projet 1 terminé : les 15 portes de base (Not, And, Or, Xor, Mux, DMux, versions 16 bits et multi-voies)", en: "Project 1 done: the 15 basic gates (Not, And, Or, Xor, Mux, DMux, 16-bit and multi-way versions)" },
+      { fr: "Penser une porte comme un composant relié par des fils, et non comme une fonction : c'est ce qui m'a débloqué sur les portes 16 bits", en: "Thinking of a gate as a component connected by wires, not as a function: that's what unblocked me on 16-bit gates" },
+      { fr: "Projet 2 terminé : additionneurs, incrémenteur et ALU 16 bits. L'ALU a été le plus difficile, abordée en la découpant en sous-composants", en: "Project 2 done: adders, incrementer and 16-bit ALU. The ALU was the hardest part, tackled by splitting it into smaller components" },
+      { fr: "Projet 3 en cours : bit et registre 16 bits faits, RAM et compteur de programme à suivre", en: "Project 3 in progress: bit and 16-bit register done, RAM and program counter next" },
+      { fr: "Chaque puce écrite en HDL et validée dans le simulateur du cours", en: "Every chip written in HDL and validated in the course simulator" },
+      { fr: "Démarche et difficultés notées projet par projet dans le dépôt", en: "Approach and difficulties written up project by project in the repository" },
+    ],
+  },
   {
     id: "infra-segmentee",
     domain: "cyber",
@@ -51,7 +74,6 @@ const projets = [
       { src: shotInfraClamav, alt: { fr: "Fichier de test EICAR bloqué par ClamAV via Amavis", en: "EICAR test file blocked by ClamAV through Amavis" } },
       { src: shotInfraRoundcube, alt: { fr: "Webmail Roundcube : Alice reçoit le courriel de Bob", en: "Roundcube webmail: Alice receives Bob's email" } },
     ],
-    featured: true,
     description:
       { fr: "Projet réalisé seul, sur plusieurs TP : un réseau d'entreprise segmenté en WAN, DMZ et LAN, sur lequel j'ai déployé les services qu'on attend en entreprise, en ne laissant passer que le strict nécessaire. Chaque étape est documentée dans un rapport.", en: "Solo project over several lab sessions: a company network split into WAN, DMZ and LAN, on which I deployed the services a company expects, letting through only what's strictly needed. Each step is documented in a report." },
     points: [
@@ -90,7 +112,7 @@ const projets = [
   },
   {
     id: "gamehacking",
-    domain: "cyber",
+    domain: "embarque",
     title: "Gamehacking Journey",
     label: { fr: "Rétro-ingénierie et manipulation mémoire sur des jeux open source, en C++.", en: "Reverse engineering and memory manipulation on open source games, in C++." },
     origin: "Perso",
@@ -298,6 +320,6 @@ const projets = [
 ];
 
 export const origins = ["Perso", "IUT", "Alternance"];
-export const domains = ["cyber", "dev"];
+export const domains = ["embarque", "cyber", "dev"];
 
 export default projets;

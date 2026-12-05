@@ -4,6 +4,14 @@ import SectionTitle from "../../../components/SectionTitle";
 import Reveal from "../../../components/Reveal";
 import { useLang } from "../../../utils/i18n";
 
+// Uniquement ce qu'un projet justifie (Nand2Tetris, Gamehacking Journey)
+const embedded = [
+  { fr: "Logique combinatoire", en: "Combinational logic" },
+  { fr: "Logique séquentielle (bascules, registres)", en: "Sequential logic (flip-flops, registers)" },
+  { fr: "HDL (Nand2Tetris)", en: "HDL (Nand2Tetris)" },
+  { fr: "Assembleur", en: "Assembly" },
+];
+
 const cyber = [
   { fr: "Audit et test d'intrusion", en: "Security audits and pentesting" },
   { fr: "Sécurité web", en: "Web security" },
@@ -20,13 +28,24 @@ function About() {
       <div className="grid gap-12 md:grid-cols-2 md:gap-16">
         <div>
           <SectionTitle
-            title={t({ fr: "Cybersécurité et développement logiciel", en: "Cybersecurity and software development" })}
+            title={t({ fr: "Embarqué, sécurité et développement", en: "Embedded, security and software" })}
           >
             {lang === "fr"
-              ? "Je fais de la cybersécurité depuis le lycée avec les CTF, et je l'ai prolongée en BUT avec le parcours déploiement d'applications communicantes et sécurisées. Côté code, j'ai commencé par des applications web et des outils en Python, puis du Go et du Vue en alternance."
-              : "I've been doing cybersecurity since high school through CTFs, and I carried it on at university with a track focused on secure networked applications. On the code side, I started with web apps and Python tools, then Go and Vue during my work-study."}
+              ? "Je fais de la cybersécurité depuis le lycée avec les CTF, et je l'ai prolongée en BUT avec le parcours déploiement d'applications communicantes et sécurisées. La rétro-ingénierie m'a fait lire de l'assembleur et m'a donné envie de comprendre ce qui se passe sous le logiciel : je construis maintenant un ordinateur à partir de portes Nand. Côté code, j'ai commencé par des applications web et des outils en Python, puis du Go et du Vue en alternance."
+              : "I've been doing cybersecurity since high school through CTFs, and I carried it on at university with a track focused on secure networked applications. Reverse engineering got me reading assembly and made me want to understand what happens below the software: I'm now building a computer from Nand gates. On the code side, I started with web apps and Python tools, then Go and Vue during my work-study."}
           </SectionTitle>
           <Reveal>
+            <p className="mb-3 text-sm font-semibold text-ink">{t({ fr: "Côté électronique / embarqué", en: "Electronics / embedded" })}</p>
+            <ul className="mb-6 flex flex-wrap gap-2">
+              {embedded.map((item) => (
+                <li
+                  key={t(item)}
+                  className="rounded-md border border-line bg-surface px-3 py-1 text-sm text-ink"
+                >
+                  {t(item)}
+                </li>
+              ))}
+            </ul>
             <p className="mb-3 text-sm font-semibold text-ink">{t({ fr: "Côté cyber", en: "Cybersecurity" })}</p>
             <ul className="flex flex-wrap gap-2">
               {cyber.map((item) => (

@@ -6,7 +6,7 @@ import k9s from "../../assets/skills/k9s.svg";
 const groups = [
   { title: { fr: "Système & sécurité", en: "Systems & security" }, skills: ["linux", "kali", "windows", "bash", "raspberrypi", "nginx", "cloudflare"] },
   { title: "Infra & DevSecOps", skills: ["docker", "kubernetes", "k9s", "ansible", "githubactions", "gitlab", "azure", "git"] },
-  { title: { fr: "Langages", en: "Languages" }, skills: ["golang", "python", "java", "js", "ts", "php"] },
+  { title: { fr: "Langages", en: "Languages" }, skills: ["golang", "python", "cpp", "java", "js", "ts", "php"] },
   { title: "Web", skills: ["react", "vuejs", "nodejs", "express", "fastapi", "tailwind"] },
   { title: { fr: "Bases de données", en: "Databases" }, skills: ["mysql", "sqlite", "mongodb"] },
 ];
@@ -32,6 +32,7 @@ const names = {
   git: "Git",
   golang: "Go",
   python: "Python",
+  cpp: "C++",
   java: "Java",
   js: "JavaScript",
   ts: "TypeScript",

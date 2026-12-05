@@ -2,8 +2,8 @@ import { useEffect, useState } from 'react';
 import { useLang } from '../../utils/i18n';
 
 const titlesByLang = {
-    fr: ["en recherche d'alternance", "joueur de CTF", "challmaker", "développeur en alternance"],
-    en: ["looking for a work-study", "a CTF player", "a CTF challenge maker", "a work-study developer"],
+    fr: ["en recherche d'alternance", "tourné vers l'embarqué", "joueur de CTF", "challmaker", "développeur en alternance"],
+    en: ["looking for a work-study", "into embedded systems", "a CTF player", "a CTF challenge maker", "a work-study developer"],
 };
 
 // Remonté avec une key par langue (voir sections/Home/Top) pour repartir de zéro
