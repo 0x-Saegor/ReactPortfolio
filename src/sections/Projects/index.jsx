@@ -37,8 +37,8 @@ function Projects({ featured = false }) {
           title={t({ fr: "Projets en embarqué et en cybersécurité", en: "Embedded and cybersecurity projects" })}
         >
           {t({
-            fr: "Électronique numérique, rétro-ingénierie, test d'intrusion. Les projets réalisés pendant le BUT sont marqués IUT avec l'année concernée.",
-            en: "Digital electronics, reverse engineering, penetration testing. Projects done during my degree are tagged IUT with the year.",
+            fr: "Une sélection de mes projets : un ordinateur construit à partir de portes logiques, de la rétro-ingénierie et des audits de sécurité. Ceux réalisés au BUT sont marqués IUT.",
+            en: "A selection of my projects: a computer built from logic gates, reverse engineering and security audits. Those done during my degree are tagged IUT.",
           })}
         </SectionTitle>
       ) : (
