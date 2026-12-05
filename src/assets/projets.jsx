@@ -204,16 +204,17 @@ const projets = [
   {
     id: "challmaker",
     domain: "cyber",
-    title: { fr: "Challmaker au Bl'Hack CTF", en: "Challmaker at Bl'Hack CTF" },
-    label: { fr: "Conception de challenges pour le CTF de l'IUT de Vannes, édition 2025.", en: "Designing challenges for the IUT de Vannes CTF, 2025 edition." },
+    title: { fr: "Bl'Hack CTF : challmaker puis organisateur", en: "Bl'Hack CTF: challenge maker, then organizer" },
+    label: { fr: "Le CTF de l'IUT de Vannes : des challenges pour l'édition 2025, puis l'organisation de l'édition 2026.", en: "The IUT de Vannes CTF: challenges for the 2025 edition, then organizing the 2026 edition." },
     origin: "Perso",
-    year: 2025,
+    year: 2026,
     tags: ["Reverse", "OSINT", "Go", "Python"],
     image: challmaker,
     screenshots: [{ src: shotBadEncryption, alt: { fr: "Graphe de désassemblage du challenge BadEncryption", en: "Disassembly graph of the BadEncryption challenge" } }],
     description:
       { fr: "Passer de l'autre côté oblige à se demander ce que le joueur voit vraiment dans un binaire, et combien d'indices il faut pour que ce soit dur sans être injuste. L'objectif : des challenges qu'on ne valide pas en les donnant simplement à une IA.", en: "Switching sides makes you think about what a player actually sees in a binary, and how many hints it takes to be hard without being unfair. The goal: challenges you can't solve just by handing them to an AI." },
     points: [
+      { fr: "Organisateur de l'édition 2026 : sponsors, subventions, recrutement des challmakers, création de challenges, infrastructure", en: "Organizer of the 2026 edition: sponsors, grants, recruiting challenge makers, creating challenges, infrastructure" },
       { fr: "BadEncryption : un challenge de reverse engineering en Go, avec writeup", en: "BadEncryption: a reverse engineering challenge in Go, with a writeup" },
       { fr: "Voyage Temporel : une suite de quatre challenges OSINT, de facile à très difficile", en: "Voyage Temporel: a series of four OSINT challenges, from easy to very hard" },
       { fr: "Scoring dynamique, essais limités et indices sur la plateforme", en: "Dynamic scoring, limited attempts and hints on the platform" },
