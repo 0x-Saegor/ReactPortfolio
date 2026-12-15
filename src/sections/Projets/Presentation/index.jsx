@@ -36,16 +36,18 @@ function Presentation({ projectId, reverse = false }) {
                 {t({ fr: "Code sur GitHub", en: "Code on GitHub" })}
               </a>
             )}
-            {projet.blog && (
+            {/* blog : une chaîne, ou une liste {href, label} (même format que ProjectDialog) */}
+            {[].concat(projet.blog ?? []).map((b) => (
               <a
-                href={projet.blog}
+                key={b.href ?? b}
+                href={b.href ?? b}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center rounded-md border border-line px-4 py-2 text-sm font-medium text-ink transition-colors hover:border-accent hover:text-accent"
               >
-                {t({ fr: "Article de blog", en: "Blog post" })}
+                {t(b.label ?? { fr: "Article de blog", en: "Blog post" })}
               </a>
-            )}
+            ))}
           </div>
         </Reveal>
         {shot && (
